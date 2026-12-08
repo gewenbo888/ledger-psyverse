@@ -65,9 +65,44 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "Life Ledger — 生命账簿",
+    url: "https://ledger.psyverse.fun/",
+    applicationCategory: "LifestyleApplication",
+    operatingSystem: "Any",
+    isAccessibleForFree: true,
+    inLanguage: ["en", "zh-CN"],
+    description:
+      "A 100-year weekly life canvas, daily-decision compounding simulator, and quiet mirror for how human time and attention are spent.",
+    author: {
+      "@type": "Person",
+      name: "Gewenbo",
+      url: "https://psyverse.fun",
+      sameAs: ["https://psyverse.fun/payment", "https://psyverse.fun/pay"],
+    },
+    isPartOf: { "@type": "WebSite", name: "Psyverse", url: "https://psyverse.fun/" },
+    relatedLink: [
+      "https://bluefruit.psyverse.fun/",
+      "https://ai-for-money.psyverse.fun/",
+      "https://aha.psyverse.fun/",
+      "https://architect.psyverse.fun/",
+      "https://chainmind.psyverse.fun/",
+      "https://convergence.psyverse.fun/",
+      "https://ideaspace.psyverse.fun/",
+      "https://psyverse.fun/pay",
+      "https://psyverse.fun/payment",
+    ],
+  };
+
   return (
     <html lang="en" className={`${cormorant.variable} ${inter.variable} ${mono.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <LedgerProvider>
           <Nav />
           {children}
