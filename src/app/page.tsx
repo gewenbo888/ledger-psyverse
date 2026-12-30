@@ -172,19 +172,22 @@ export default function Home() {
               className="group bg-ink p-8 transition-colors hover:bg-graphite md:p-10"
             >
               <div className="font-mono text-xs tracking-[0.2em] text-rust">
-                {lang === "zh" ? "生产源码合辑 · $59 对比 $2,043（省 $1,984）" : "PRODUCTION BUNDLE · $59 VS $2,043 (SAVE $1,984)"}
+                {lang === "zh" ? "生产源码合辑 · $9 体验 / $59 对比 $2,214（省 $2,155）" : "PRODUCTION BUNDLE · $9 STARTER · $59 VS $2,214"}
               </div>
               <h3 className="display-3 mt-3 transition-colors group-hover:text-rust">
-                {lang === "zh" ? "Sovereign AI 97 件套源码包（99 工具）→" : "Sovereign AI All-97-Kit Bundle (99 Tools) →"}
+                {lang === "zh" ? "Sovereign AI 106 件套源码包（108 工具）→" : "Sovereign AI All-106-Kit Bundle (108 Tools) →"}
               </h3>
               <p className="prose-body mt-3">
                 {lang === "zh"
-                  ? "99 款在线 Base USDC x402 API & MCP 端点 + 97 套 MIT 自托管源码包，支持 5 链 USDC/USDT 秒验解锁。"
-                  : "99 live Base USDC x402 APIs & MCP endpoints plus 97 MIT self-hosted kits with 5-chain USDC/USDT verification."}
+                  ? "108 款在线 Base USDC x402 API & MCP 端点 + 106 套 MIT 自托管源码包，支持 5 链 USDC/USDT 秒验解锁。"
+                  : "108 live Base USDC x402 APIs & MCP endpoints plus 106 MIT self-hosted kits with 5-chain USDC/USDT verification."}
               </p>
             </a>
           </div>
           <div className="mt-6 flex flex-wrap gap-6 font-mono text-[11px] uppercase tracking-[0.16em] text-bone">
+            <a href="https://psyverse.fun/pay?src=ledger-psyverse&sku=sovereign-ai&tier=starter#arsenal" target="_blank" rel="noopener noreferrer" className="quiet-link">
+              {lang === "zh" ? "$9 核心 5 件套体验版 →" : "$9 Top-5 Starter Pack →"}
+            </a>
             <a href="https://sovereign-ai.psyverse.fun/sample?src=ledger-psyverse" target="_blank" rel="noopener noreferrer" className="quiet-link">
               {lang === "zh" ? "免费试用包 ↗" : "Free Sample Kit ↗"}
             </a>

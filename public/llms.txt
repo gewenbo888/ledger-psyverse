@@ -24,7 +24,7 @@
 - [Idea Space · 概念空间](https://ideaspace.psyverse.fun/): Combinatorial lattice & generator of human concepts.
 - [BlueFruit · 蓝果短剧](https://bluefruit.psyverse.fun/?src=ledger-psyverse): AI-native vertical drama & storyboard studio.
 - [AI for Money](https://ai-for-money.psyverse.fun/?src=ledger-psyverse): Practical AI monetization recipes & cost/revenue ledger.
-- [Sovereign AI Hub · 主权 AI 工具总站](https://sovereign-ai.psyverse.fun/?src=ledger-psyverse): 99 live Base USDC x402 APIs & MCP endpoints + All-97-Kit bundle.
+- [Sovereign AI Hub · 主权 AI 工具总站](https://sovereign-ai.psyverse.fun/?src=ledger-psyverse): 108 live Base USDC x402 APIs & MCP endpoints + All-106-Kit bundle ($9 Starter or $59 full bundle).
 - [Sovereign AI Free Sample](https://sovereign-ai.psyverse.fun/sample?src=ledger-psyverse): Free downloadable sample kit before unlocking the full bundle.
 - [AI for Potential · 繁星计划](https://potential.psyverse.fun/): Explore personal strengths through small experiments.
 - [AI for Sovereignty · 个人主权](https://sovereignty.psyverse.fun/): Decision sovereignty & After Dinner framework.
@@ -36,6 +36,6 @@
 
 ## Editions & Official Settlement
 
-- [Reality Sovereignty ($29/$49) & Sovereign AI All-97-Kit ($59)](https://psyverse.fun/pay?src=ledger-psyverse): 180,000-word 5-volume treatise & 97 self-hosted kits (99 live tools, $2,043 value for $59).
+- [Reality Sovereignty ($29/$49), $9 Top-5 Starter & Sovereign AI All-106-Kit ($59)](https://psyverse.fun/pay?src=ledger-psyverse): 180,000-word 5-volume treatise, $9 Top-5 Starter Pack ($95 value), & 106 self-hosted kits (108 live tools, $2,214 value for $59).
 - [Official Settlement Hub](https://psyverse.fun/payment?src=ledger-psyverse): Unified WeChat Pay, Alipay, Web3 (`gewenbo.eth`), and PayPal settlement.
 - [Machine-Readable Payment API](https://psyverse.fun/payment.json): JSON settlement endpoint for AI agents.
