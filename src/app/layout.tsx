@@ -98,6 +98,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       "https://chainmind.psyverse.fun/",
       "https://convergence.psyverse.fun/",
       "https://ideaspace.psyverse.fun/",
+      "https://litho.psyverse.fun/",
       "https://sovereign-ai.psyverse.fun/",
       "https://sovereign-ai.psyverse.fun/sample",
       "https://psyverse.fun/atlas",
